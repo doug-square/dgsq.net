@@ -5,8 +5,33 @@
     <link>https://dgsq.net/</link>
     <description></description>
     <language>en</language>
-    <lastBuildDate>Wed, 29 Jul 2026 20:35:03 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:15:11 -0600</lastBuildDate>
     <atom:link href="https://dgsq.net/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+        <title>Kindle Is Annoying</title>
+        <link>https://dgsq.net/2026/12/29/kindle/</link>
+        <guid isPermaLink="true">https://dgsq.net/2026/12/29/kindle/</guid>
+        <pubDate>Mon, 28 Dec 2026 23:00:00 -0600</pubDate>
+        <atom:updated>2026-12-28T23:00:00-06:00</atom:updated>
+        <description><![CDATA[<p>I got a kindle recently. It has a neat feature called Vocabulary Builder. It
+tracks the words that you look up, as well as the context in which you saw them.
+Seems useful for learning new words, especially when reading in a foreign
+language.</p>
+<p>However, I prefer <a href="https://apps.ankiweb.net/">Anki</a> for reviewing cards, so
+naturally I looked for a way to export the list of words from the Kindle to my
+computer for that. But it turns out that on the newest models, this is
+<a href="https://www.reddit.com/r/Anki/comments/1qpawrh/export_kindle_vocabulary_builder_words_into_anki/">impossible</a>.
+Thus, these newer models appear to be less feature-rich in this sense than the
+older (pre-2024) models.</p>
+<p>I raised this point on a forum thread about this issue the other day, but when I
+looked again today, I saw that this forum thread has now
+<a href="https://www.amazonforum.com/s/question/0D5at00000eyeLaCAI">disappeared</a>. So
+that's kind of annoying.</p>
+<hr />
+<p><img src="/images/kindle.png" alt="A message I posted on the amanzon forums" /></p>
+<p>I've blanked out parts of the usernames because you never know.</p>]]></description>
+        <dc:creator>dgsq (dgsq@dgsq.net)</dc:creator>
+    </item>
     <item>
         <title>Relearning (?) German</title>
         <link>https://dgsq.net/2026/07/29/relearning-german/</link>
@@ -40,8 +65,14 @@ thanks for bearing with me.</p>]]></description>
         <link>https://dgsq.net/2026/06/30/gen-ai-arch/</link>
         <guid isPermaLink="true">https://dgsq.net/2026/06/30/gen-ai-arch/</guid>
         <pubDate>Tue, 30 Jun 2026 00:00:00 -0500</pubDate>
-        <atom:updated>2026-06-30T00:00:00-05:00</atom:updated>
-        <description><![CDATA[<p>Almost a decade ago, I was an intern at certain large tech company, working on a
+        <atom:updated>2026-12-28T23:00:00-06:00</atom:updated>
+        <description><![CDATA[<p>Update: I feel like this post was a bit pessimistic. I obviously still think
+that there are plenty of issues regarding AI and computer architecture (and
+engineering more broadly) that still need to be considered, but that there are
+still things worth solving as humans, even if those things <em>are</em> different than
+before.</p>
+<hr />
+<p>Almost a decade ago, I was an intern at certain large tech company, working on a
 team that no longer exists. I was living on the third floor of a house that
 lodged around 15 other people who temporarily found themselves in Seattle for
 one reason or another. The standard introduction included our tech stack, and so
