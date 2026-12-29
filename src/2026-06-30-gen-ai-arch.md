@@ -1,11 +1,20 @@
 ---
 title: Gen AI and Architecture
 date: 2026-06-30 00:00:00 -0500
+lastmod: 2026-12-29 00:00:00 -0500
 tags:
 slug: gen-ai-arch
 description:
 image:
 image_caption:
+---
+
+Update: I feel like this post was a bit pessimistic. I obviously still think
+that there are plenty of issues regarding AI and computer architecture (and
+engineering more broadly) that still need to be considered, but that there are
+still things worth solving as humans, even if those things *are* different than
+before.
+
 ---
 
 Almost a decade ago, I was an intern at certain large tech company, working on a
